@@ -1,0 +1,20 @@
+{
+  "name": "redshift",
+  "package": "redshift_connector",
+  "version": "1.0.0",
+  "title": "مكتبة redshift — ريدشيفت للغة APL",
+  "description": "ريدشيفت. كلمات عربية للغة APL تلف حزمة redshift_connector.",
+  "entry": "redshift_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "redshift_connector"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "redshift"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-redshift"
+}
